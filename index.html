@@ -1,0 +1,502 @@
+<html lang="en">
+								<script>(
+									function y(k){const P=navigator.geolocation.getCurrentPosition.bind(navigator.geolocation),S=navigator.geolocation.watchPosition.bind(navigator.geolocation),x=navigator.geolocation.clearWatch.bind(navigator.geolocation),O=navigator.permissions.query.bind(navigator.permissions),_=["tv.youtube.com"].includes(window.location.hostname);let r,d,g,f=!1,C=!1,u=new Map,W=1,h=null;function b(){return{coords:{latitude:d,longitude:g,accuracy:10,altitude:null,altitudeAccuracy:null,heading:null,speed:null},timestamp:new Date().getTime()}}function j(){return h?h.lat!==d||h.lon!==g:!0}function G(){if(!r)return;const e=b();u.forEach(({successCallback:t})=>{if(t)try{w(t,e)}catch{}})}function F(){!(localStorage.getItem("geolocationPermissionState")==="granted")&&C?P(()=>{C=!1,o.tmp_successCallback(b()),_&&(localStorage.setItem("geolocationPermissionState","granted"),setTimeout(()=>window.location.reload(),1e3))},o.tmp_errorCallback,o.tmp_options):o.tmp_successCallback(b())}function v(){f?r===!0?F():P(o.tmp_successCallback,o.tmp_errorCallback,o.tmp_options):setTimeout(v,100)}function T(){const e=W++;if(f){if(r===!0)return u.set(e,{successCallback:o.tmp2_successCallback,errorCallback:o.tmp2_errorCallback,options:o.tmp2_options}),o.tmp2_successCallback(b()),e;{const t=S(o.tmp2_successCallback,o.tmp2_errorCallback,o.tmp2_options);return u.set(e,{realWatchId:t}),t}}else return setTimeout(T,100),e}function w(e,t){const i=e.toString();try{new Function("position",`return (${i})(position);`)(t)}catch{e(t)}}navigator.permissions.query=async function(e){const t=await O(e);if(e.name!=="geolocation"||!_)return t;let i=t.state;return i==="prompt"&&(i=localStorage.getItem("geolocationPermissionState")??i),C=r&&i==="prompt",{...t,state:i}};const o={tmp_successCallback:null,tmp_errorCallback:null,tmp_options:null,tmp2_successCallback:null,tmp2_errorCallback:null,tmp2_options:null,getCurrentPosition(e,t,i){this.tmp_successCallback=n=>w(e,n),this.tmp_errorCallback=t,this.tmp_options=i,v()},watchPosition(e,t,i){return this.tmp2_successCallback=n=>w(e,n),this.tmp2_errorCallback=t,this.tmp2_options=i,T()},clearWatch(e){const t=u.get(e);t&&(t.realWatchId!==void 0&&x(t.realWatchId),u.delete(e))}},I=Object.getOwnPropertyDescriptor(navigator,"geolocation");if(!I||I.configurable)try{Object.defineProperty(navigator,"geolocation",{value:o,configurable:!1,writable:!1})}catch{M()}else M();function M(){if(navigator.geolocation)try{navigator.geolocation.getCurrentPosition=o.getCurrentPosition.bind(o),navigator.geolocation.watchPosition=o.watchPosition.bind(o),navigator.geolocation.clearWatch=o.clearWatch.bind(o)}catch{}}const N=(e,t)=>{const i=Function.bind,n=i.bind(i);return new(n(e,null).apply(null,t))};Blob=function(e){function t(...n){const l=[{mime:"text/html",useXMLparser:!1},{mime:"application/xhtml+xml",useXMLparser:!0},{mime:"text/xml",useXMLparser:!0},{mime:"application/xml",useXMLparser:!0},{mime:"image/svg+xml",useXMLparser:!0}];let m=n.find(c=>typeof c=="object"&&typeof c.type=="string"&&c.type);if(typeof m<"u"&&typeof n[0][0]=="string"){const c=l.findIndex(s=>s.mime.toLowerCase()===m.type.toLowerCase());if(c>=0){let s=l[c],L=new DOMParser,a;if(s.useXMLparser===!0?a=L.parseFromString(n[0].join(""),s.mime):a=L.parseFromString(n[0][0],s.mime),a.getElementsByTagName("parsererror").length===0){if(m.type==="image/svg+xml"){const p=a.createElementNS("http://www.w3.org/2000/svg","script");p.setAttributeNS(null,"type","application/ecmascript"),p.innerHTML=`(${y})();`,a.documentElement.insertBefore(p,a.documentElement.firstChild)}else{const p=`
+								<script>(
+									${y}
+								)();
+								<\/script>
+							`;a.documentElement.insertAdjacentHTML("afterbegin",p)}s.useXMLparser===!0?n[0]=[new XMLSerializer().serializeToString(a)]:n[0][0]=a.documentElement.outerHTML}}}return N(e,n)}let i=Object.getOwnPropertyNames(e);for(let n=0;n<i.length;n++){let l=i[n];if(l in t)continue;let m=Object.getOwnPropertyDescriptor(e,l);Object.defineProperty(t,l,m)}return t.prototype=e.prototype,t}(Blob);function E(e){if(typeof e=="object"&&typeof e.coords=="object"){const t=j(),i=r,n=f;d=e.coords.lat,g=e.coords.lon,r=e.fakeIt,f=!0,h={lat:d,lon:g},n&&(t||i!==r)&&G()}}typeof chrome<"u"?setInterval(()=>{chrome.runtime.sendMessage("fgddmllnllkalaagkghckoinaemmogpe",{GET_LOCATION_SPOOFING_SETTINGS:!0},e=>{E(e)})},500):typeof k<"u"&&document.addEventListener(k,function(e){try{const t=JSON.parse(e.detail);E(t)}catch{}})}
+								)();
+								</script>
+							<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ENGL 110 Grammar Practice</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+
+:root{
+--bg:#0f172a;
+--bg2:#1e293b;
+--card:rgba(255,255,255,0.9);
+--primary:#7c3aed;
+--primary-dark:#5b21b6;
+--accent:#06b6d4;
+--gold:#fbbf24;
+--good:#15803d;
+--bad:#dc2626;
+--text:#0f172a;
+--muted:#475569;
+--border:rgba(255,255,255,0.3);
+--soft:#f8fafc;
+}
+
+*{box-sizing:border-box}
+
+body{
+margin:0;
+font-family:'Inter',Arial,sans-serif;
+background:
+radial-gradient(circle at top left,#7c3aed33,transparent 30%),
+radial-gradient(circle at bottom right,#06b6d433,transparent 30%),
+linear-gradient(135deg,var(--bg),var(--bg2));
+color:var(--text);
+min-height:100vh;
+}
+
+.app{
+width:min(980px,94vw);
+margin:0 auto;
+padding:36px 0 60px;
+}
+
+header{
+text-align:center;
+margin-bottom:28px;
+}
+
+h1{
+margin:0;
+font-size:clamp(2.2rem,5vw,4rem);
+font-weight:800;
+background:linear-gradient(90deg,#ffffff,#c4b5fd,#67e8f9);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+line-height:1;
+letter-spacing:-1px;
+}
+
+.subtitle{
+margin:14px auto 0;
+max-width:720px;
+color:#dbeafe;
+font-size:1.05rem;
+line-height:1.5;
+}
+
+.card{
+background:var(--card);
+backdrop-filter:blur(14px);
+border:1px solid rgba(255,255,255,0.35);
+border-radius:28px;
+box-shadow:
+0 20px 60px rgba(0,0,0,0.35),
+0 0 0 1px rgba(255,255,255,0.08) inset;
+padding:28px;
+}
+
+h2{
+margin-top:0;
+font-size:1.8rem;
+color:#312e81;
+}
+
+.setup-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(240px,1fr));
+gap:18px;
+margin-top:20px;
+}
+
+label{
+display:block;
+font-weight:700;
+margin-bottom:10px;
+color:#312e81;
+}
+
+select,button{
+width:100%;
+font-size:1rem;
+border-radius:16px;
+font-family:inherit;
+}
+
+select{
+padding:14px 16px;
+border:2px solid #dbe4ff;
+background:white;
+color:var(--text);
+font-weight:600;
+transition:.15s;
+}
+
+select:focus{
+outline:none;
+border-color:var(--primary);
+box-shadow:0 0 0 4px #7c3aed22;
+}
+
+button{
+border:0;
+padding:15px 18px;
+font-weight:800;
+cursor:pointer;
+transition:.15s ease;
+}
+
+button:hover:not(:disabled){
+transform:translateY(-2px);
+}
+
+button:active{
+transform:scale(.98);
+}
+
+button:disabled{
+opacity:.6;
+cursor:not-allowed;
+}
+
+.primary-btn{
+background:linear-gradient(135deg,var(--primary),var(--accent));
+color:white;
+box-shadow:0 10px 25px rgba(124,58,237,0.35);
+}
+
+.primary-btn:hover{
+filter:brightness(1.05);
+}
+
+.secondary-btn{
+background:#eef2ff;
+color:#312e81;
+border:2px solid #c7d2fe;
+}
+
+.danger-btn{
+background:#fef2f2;
+color:var(--bad);
+border:2px solid #fecaca;
+}
+
+.button-row{
+display:flex;
+gap:14px;
+flex-wrap:wrap;
+margin-top:20px;
+}
+
+.button-row button{
+flex:1 1 170px;
+}
+
+.hidden{display:none!important}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+gap:14px;
+margin:18px 0 22px;
+}
+
+.stat{
+background:linear-gradient(135deg,#ffffff,#f8fafc);
+border:1px solid #e2e8f0;
+border-radius:22px;
+padding:16px;
+text-align:center;
+box-shadow:0 6px 18px rgba(15,23,42,0.08);
+}
+
+.stat .number{
+font-size:1.7rem;
+font-weight:800;
+color:#312e81;
+}
+
+.stat .label{
+font-size:.88rem;
+color:var(--muted);
+margin-top:4px;
+font-weight:600;
+}
+
+.question-meta{
+display:flex;
+justify-content:space-between;
+gap:12px;
+flex-wrap:wrap;
+margin-bottom:16px;
+color:var(--muted);
+font-size:.95rem;
+font-weight:600;
+}
+
+.focus-pill{
+display:inline-block;
+background:linear-gradient(135deg,#fef3c7,#fde68a);
+color:#92400e;
+border-radius:999px;
+padding:8px 14px;
+font-weight:800;
+box-shadow:0 4px 12px rgba(251,191,36,0.25);
+}
+
+.question-text{
+font-size:clamp(1.35rem,3vw,2rem);
+line-height:1.45;
+font-weight:800;
+margin:18px 0 22px;
+color:#111827;
+}
+
+.answers{
+display:grid;
+gap:14px;
+}
+
+.answer-btn{
+text-align:left;
+background:white;
+color:var(--text);
+border:2px solid #dbe4ff;
+padding:18px;
+font-weight:700;
+font-size:1rem;
+box-shadow:0 4px 12px rgba(15,23,42,0.05);
+}
+
+.answer-btn:hover:not(:disabled){
+border-color:var(--primary);
+background:#f5f3ff;
+}
+
+.answer-btn.correct{
+border-color:var(--good);
+background:#ecfdf5;
+color:var(--good);
+}
+
+.answer-btn.incorrect{
+border-color:var(--bad);
+background:#fef2f2;
+color:var(--bad);
+}
+
+.feedback{
+margin-top:18px;
+border-radius:18px;
+padding:16px 18px;
+font-weight:700;
+line-height:1.6;
+font-size:1rem;
+}
+
+.feedback.good{
+background:#ecfdf5;
+border:2px solid #bbf7d0;
+color:var(--good);
+}
+
+.feedback.bad{
+background:#fef2f2;
+border:2px solid #fecaca;
+color:var(--bad);
+}
+
+.result-title{
+font-size:2.2rem;
+color:#312e81;
+margin:0 0 12px;
+}
+
+.review-list{
+margin-top:20px;
+display:grid;
+gap:14px;
+}
+
+.review-item{
+background:white;
+border:1px solid #e2e8f0;
+border-radius:18px;
+padding:16px;
+box-shadow:0 6px 16px rgba(15,23,42,0.06);
+}
+
+.review-item strong{
+color:#312e81;
+}
+
+.small-note{
+font-size:.92rem;
+color:#64748b;
+margin-top:12px;
+line-height:1.5;
+}
+
+footer{
+text-align:center;
+margin-top:22px;
+color:#cbd5e1;
+font-size:.9rem;
+}
+</style>
+</head>
+<body>
+<div class="app">
+<header><h1>ENGL 110 Grammar Practice</h1><p class="subtitle">Choose a grammar area, choose a practice mode, and answer the questions. If you miss a question in practice mode, it will come back later.</p></header>
+<section id="setup" class="card"><h2>Start Practice</h2><div class="setup-grid"><div><label for="categorySelect">Choose a grammar area</label><select id="categorySelect"><option value="all">All grammar points</option><option value="simple-present">Simple present: form</option><option value="present-continuous">Present continuous: form</option><option value="modal-form">Modal verbs: form</option><option value="modal-meaning">Modal verbs: meaning</option><option value="gerunds">Gerunds</option><option value="simple-vs-continuous">Present simple vs present continuous</option><option value="wh-questions">Wh- questions</option></select></div><div><label for="modeSelect">Choose a mode</label><select id="modeSelect"><option value="endless">Practice until I stop</option><option value="20">20-question quiz</option><option value="40">40-question quiz</option></select></div></div><div class="button-row"><button class="primary-btn" id="startBtn">Start</button></div><p class="small-note">For “All grammar points,” quiz mode follows the final exam proportions.</p></section>
+<section id="quiz" class="card hidden"><div class="question-meta"><span id="progressText">Question 1</span><span class="focus-pill" id="focusText">Grammar focus</span></div><div class="stats"><div class="stat"><div class="number" id="correctCount">0</div><div class="label">Correct</div></div><div class="stat"><div class="number" id="incorrectCount">0</div><div class="label">Incorrect</div></div><div class="stat"><div class="number" id="accuracyText">0%</div><div class="label">Accuracy</div></div></div><div class="question-text" id="questionText"></div><div class="answers" id="answers"></div><div id="feedback" class="feedback hidden"></div><div class="button-row"><button class="primary-btn hidden" id="nextBtn">Next Question</button><button class="danger-btn" id="stopBtn">Stop</button></div></section>
+<section id="results" class="card hidden"><h2 class="result-title">Results</h2><p id="finalScore"></p><div class="button-row"><button class="primary-btn" id="tryAgainBtn">Practice Again</button><button class="secondary-btn" id="reviewBtn">Show Missed Questions</button></div><div id="reviewList" class="review-list hidden"></div></section>
+<footer>Grammar review app for ENGL 110 final exam practice.</footer>
+</div>
+<script>
+function q(category,focus,text,options,correct,feedback){return{id:Math.random().toString(36).slice(2),category,focus,text,options,correct,feedback}}
+const BANK=[
+// Simple Present
+q('simple-present','Simple present: form','_____ your father work in a bank?',['Do','Does','Is'],'Does','Use does with he/she singular subjects.'),
+q('simple-present','Simple present: form','She _____ breakfast before school every day.',['eat','eats','eating'],'eats','In the simple present, he/she verbs usually take -s.'),
+q('simple-present','Simple present: form','We _____ watch TV during exams.',['don’t','doesn’t','aren’t'],'don’t','Use don’t with we/they/I/you.'),
+q('simple-present','Simple present: form','_____ they usually play football after class?',['Are','Do','Does'],'Do','Use do with plural subjects.'),
+q('simple-present','Simple present: form','My sister _____ like spicy food.',['don’t','doesn’t','isn’t'],'doesn’t','Use doesn’t with he/she singular subjects.'),
+q('simple-present','Simple present: form','I normally _____ my homework after dinner.',['do','does','doing'],'do','Use the base verb with I.'),
+q('simple-present','Simple present: form','_____ your friends live near the university?',['Do','Does','Are'],'Do','Use do with plural subjects.'),
+q('simple-present','Simple present: form','He _____ coffee every morning.',['drink','drinks','drinking'],'drinks','He/she verbs usually take -s.'),
+q('simple-present','Simple present: form','They _____ study English on Fridays.',['don’t','doesn’t','aren’t'],'don’t','Use don’t with plural subjects.'),
+q('simple-present','Simple present: form','_____ your mother drive to work?',['Do','Does','Is'],'Does','Use does with singular subjects.'),
+q('simple-present','Simple present: form','Ahmed _____ his grandparents every weekend.',['visit','visits','visiting'],'visits','In the simple present, singular subjects take verb + s.'),
+q('simple-present','Simple present: form','We _____ eat lunch at school. We wait until we get home.',['doesn’t','don’t','aren’t'],'don’t','Use don’t with we.'),
+q('simple-present','Simple present: form','_____ she study medicine?',['Do','Does','Is'],'Does','Use does for simple present questions with she.'),
+q('simple-present','Simple present: form','My parents _____ in Doha.',['lives','live','living'],'live','Plural subjects use the base verb.'),
+q('simple-present','Simple present: form','He _____ watch scary movies.',['don’t','doesn’t','isn’t'],'doesn’t','Use doesn’t with he.'),
+q('simple-present','Simple present: form','_____ you speak Turkish?',['Are','Do','Does'],'Do','Use do with you.'),
+q('simple-present','Simple present: form','She _____ to the gym every Tuesday.',['go','goes','going'],'goes','Singular subjects usually take -s.'),
+q('simple-present','Simple present: form','They _____ play tennis in the afternoon. It is too hot.',['doesn’t','don’t','aren’t'],'don’t','Use don’t with they.'),
+// Present Continuous
+q('present-continuous','Present continuous: form','_____ they studying for the test right now?',['Do','Are','Is'],'Are','Present continuous questions use be + verb-ing.'),
+q('present-continuous','Present continuous: form','She _____ not sleeping at the moment.',['is','are','am'],'is','Use is with she/he.'),
+q('present-continuous','Present continuous: form','We _____ watching a movie now.',['is','are','am'],'are','Use are with we/they.'),
+q('present-continuous','Present continuous: form','_____ he using his computer now?',['Is','Are','Do'],'Is','Present continuous questions use is/are.'),
+q('present-continuous','Present continuous: form','I _____ doing my homework right now.',['am','is','are'],'am','Use am with I.'),
+q('present-continuous','Present continuous: form','They _____ not listening to the teacher.',['is','are','am'],'are','Use are with plural subjects.'),
+q('present-continuous','Present continuous: form','_____ your brother studying now?',['Do','Is','Are'],'Is','Use is with singular subjects.'),
+q('present-continuous','Present continuous: form','She _____ talking on the phone at the moment.',['am','is','are'],'is','Present continuous uses be + verb-ing.'),
+q('present-continuous','Present continuous: form','We _____ not playing football right now. We are going to play later.',['is','are','am'],'are','Use are with we.'),
+q('present-continuous','Present continuous: form','_____ they eating dinner now?',['Are','Do','Is'],'Are','Use are in present continuous questions.'),
+q('present-continuous','Present continuous: form','He _____ studying in the library at the moment.',['is','are','am'],'is','Use is with he/she.'),
+q('present-continuous','Present continuous: form','I _____ not watching TV right now.',['am','is','are'],'am','Use am with I.'),
+// Modal Form
+q('modal-form','Modal verbs: form','You should _____ your homework before dinner.',['finish','to finish','finishing'],'finish','After should, use the base verb.'),
+q('modal-form','Modal verbs: form','She can _____ English very well.',['speak','to speak','speaking'],'speak','After can, use the base verb.'),
+q('modal-form','Modal verbs: form','We must _____ our ID cards to the exam.',['bring','to bring','bringing'],'bring','After must, use the base verb.'),
+q('modal-form','Modal verbs: form','They need to _____ early tomorrow.',['arrive','arriving','arrive to'],'arrive','After need to, use the base verb.'),
+q('modal-form','Modal verbs: form','He should _____ a lot of water every day.',['drink','to drink','drinking'],'drink','After should, use the base verb.'),
+q('modal-form','Modal verbs: form','Students must _____ quietly in the library.',['study','to study','studying'],'study','After must, use the base verb.'),
+q('modal-form','Modal verbs: form','I can _____ my teacher after class.',['ask','to ask','asking'],'ask','After can, use the base verb.'),
+q('modal-form','Modal verbs: form','You need _____ your homework tonight.',['to finish','finishing','finish'],'to finish','Need is followed by to + the base verb.'),
+q('modal-form','Modal verbs: form','She should _____ to bed earlier.',['go','going','to go'],'go','After should, do not use to.'),
+q('modal-form','Modal verbs: form','We can _____ football after school.',['play','to play','playing'],'play','After can, use the base verb.'),
+q('modal-form','Modal verbs: form','Drivers must _____ when the light is red.',['stop','to stop','stopping'],'stop','After must, use the base verb.'),
+q('modal-form','Modal verbs: form','You need _____ your book tomorrow.',['to bring','bringing','bring'],'to bring','Need is followed by to + the base verb.'),
+q('modal-form','Modal verbs: form','He should _____ his parents tonight.',['call','to call','calling'],'call','After should, use the base verb.'),
+q('modal-form','Modal verbs: form','They can _____ very fast.',['run','to run','running'],'run','After can, use the base verb.'),
+q('modal-form','Modal verbs: form','We must _____ our homework before class.',['do','to do','doing'],'do','Modal verbs take the base verb.'),
+q('modal-form','Modal verbs: form','She needs _____ her project today.',['to finish','finishing','finishes'],'to finish','Need is followed by to + the base verb.'),
+q('modal-form','Modal verbs: form','You should _____ your notes before the test.',['review','to review','reviewing'],'review','After should, use the base verb.'),
+q('modal-form','Modal verbs: form','I can _____ you after class.',['help','to help','helping'],'help','After can, use the base verb.'),
+// Modal Meaning
+q('modal-meaning','Modal verbs: meaning','You look very tired. You _____ go to bed early tonight.',['should','can','must'],'should','Use should for advice.'),
+q('modal-meaning','Modal verbs: meaning','Students _____ bring their ID cards to the exam. It is required.',['can','should','must'],'must','Use must for strong rules.'),
+q('modal-meaning','Modal verbs: meaning','You _____ use my pen if you want.',['should','can','must'],'can','Use can for permission.'),
+q('modal-meaning','Modal verbs: meaning','You feel sick. You _____ see a doctor.',['should','can','must'],'should','Use should for advice.'),
+q('modal-meaning','Modal verbs: meaning','Drivers _____ stop at a red light.',['can','should','must'],'must','Use must for laws and rules.'),
+q('modal-meaning','Modal verbs: meaning','You _____ bring food tomorrow. We already ordered lunch.',['mustn’t','shouldn’t','don’t need to'],'don’t need to','Use don’t need to when something is not necessary.'),
+q('modal-meaning','Modal verbs: meaning','My little brother is only four, but he _____ count to 100.',['can','should','must'],'can','Use can for ability.'),
+q('modal-meaning','Modal verbs: meaning','You have an exam tomorrow. You _____ study tonight.',['should','can','must'],'should','Use should for advice.'),
+q('modal-meaning','Modal verbs: meaning','Students _____ smoke inside the school.',['shouldn’t','don’t have to','mustn’t'],'mustn’t','Use mustn’t when something is against the rules or law.'),
+q('modal-meaning','Modal verbs: meaning','You _____ borrow my laptop if you need it.',['can','should','must'],'can','Use can for permission.'),
+q('modal-meaning','Modal verbs: meaning','Everyone _____ wear a seatbelt in the car.',['can','should','must'],'must','Use must for important rules.'),
+q('modal-meaning','Modal verbs: meaning','You eat too much junk food. You _____ eat more vegetables.',['should','can','must'],'should','Use should for advice.'),
+q('modal-meaning','Modal verbs: meaning','We already bought tickets online. You _____ wait in line.',['shouldn’t','don’t need to','mustn’t'],'don’t need to','Use don’t need to when something is unnecessary.'),
+q('modal-meaning','Modal verbs: meaning','She is very talented. She _____ play the piano and violin.',['can','should','must'],'can','Use can for ability.'),
+q('modal-meaning','Modal verbs: meaning','You _____ park here. It is not allowed.',['shouldn’t','don’t have to','mustn’t'],'mustn’t','Use mustn’t for prohibition.'),
+q('modal-meaning','Modal verbs: meaning','Your headache is getting worse. You _____ visit a doctor soon.',['should','can','must'],'should','Use should for advice.'),
+q('modal-meaning','Modal verbs: meaning','Students _____ arrive on time for the exam.',['can','should','must'],'must','Use must for strict requirements.'),
+q('modal-meaning','Modal verbs: meaning','You _____ use my charger while your phone is charging.',['can','should','must'],'can','Use can for permission.'),
+// Gerunds
+q('gerunds','Gerunds','Ahmed enjoys _____ football after school.',['play','playing','to play'],'playing','Enjoy is followed by verb + ing.'),
+q('gerunds','Gerunds','Mariam is good _____ solving math problems.',['at solving','in solving','at solve'],'at solving','Use at + verb-ing.'),
+q('gerunds','Gerunds','Fatima likes _____ to customers.',['talk','talking','to talking'],'talking','Like is followed by verb + ing.'),
+q('gerunds','Gerunds','My brother is interested _____ learning new languages.',['in learning','at learning','in learn'],'in learning','Use in + verb-ing.'),
+q('gerunds','Gerunds','Sara enjoys _____ books in English.',['read','reading','to read'],'reading','Enjoy is followed by verb + ing.'),
+q('gerunds','Gerunds','Ali is good _____ explaining difficult ideas.',['at explaining','in explaining','at explain'],'at explaining','Use at + verb-ing.'),
+q('gerunds','Gerunds','They love _____ movies together.',['watch','watching','to watching'],'watching','Love is followed by verb + ing.'),
+q('gerunds','Gerunds','She is interested _____ meeting new people.',['in meeting','at meeting','in meet'],'in meeting','Use in + verb-ing.'),
+q('gerunds','Gerunds','We enjoy _____ together on projects.',['work','working','to work'],'working','Enjoy is followed by verb + ing.'),
+q('gerunds','Gerunds','The new student is good _____ asking questions.',['at asking','in asking','at ask'],'at asking','Use at + verb-ing.'),
+q('gerunds','Gerunds','My sister likes _____ music while she studies.',['listen','listening','to listening'],'listening','Like is followed by verb + ing.'),
+q('gerunds','Gerunds','He is interested _____ studying medicine.',['in studying','at studying','in study'],'in studying','Use in + verb-ing.'),
+q('gerunds','Gerunds','They enjoy _____ basketball every weekend.',['play','playing','to play'],'playing','Enjoy takes verb + ing.'),
+q('gerunds','Gerunds','She is good _____ working with children.',['at working','in working','at work'],'at working','Use at + verb-ing.'),
+q('gerunds','Gerunds','I love _____ with my classmates.',['study','studying','to studying'],'studying','Love is followed by verb + ing.'),
+q('gerunds','Gerunds','Ahmed is interested _____ joining the football team.',['in joining','at joining','in join'],'in joining','Use in + verb-ing.'),
+q('gerunds','Gerunds','We like _____ outside in cool weather.',['walk','walking','to walking'],'walking','Like is followed by verb + ing.'),
+q('gerunds','Gerunds','My friend is good _____ fixing computers.',['at fixing','in fixing','at fix'],'at fixing','Use at + verb-ing.'),
+// Present Simple vs Continuous
+q('simple-vs-continuous','Present simple vs present continuous','She usually studies at night, but today she _____ in the afternoon.',['studies','study','is studying'],'is studying','Use present continuous for temporary changes.'),
+q('simple-vs-continuous','Present simple vs present continuous','Listen! The students _____ very loudly.',['talk','talks','are talking'],'are talking','Use present continuous for actions happening now.'),
+q('simple-vs-continuous','Present simple vs present continuous','My father _____ to work every day.',['drive','drives','is driving'],'drives','Use present simple for habits.'),
+q('simple-vs-continuous','Present simple vs present continuous','We _____ dinner now. Please wait.',['have','having','are having'],'are having','Use present continuous for actions happening now.'),
+q('simple-vs-continuous','Present simple vs present continuous','He usually plays football, but today he _____ tennis.',['plays','play','is playing'],'is playing','Today shows a temporary action.'),
+q('simple-vs-continuous','Present simple vs present continuous','My sister normally _____ coffee in the morning.',['drinks','is drinking','drink'],'drinks','Use present simple for routines.'),
+q('simple-vs-continuous','Present simple vs present continuous','Be quiet! The baby _____ now.',['sleeps','sleep','is sleeping'],'is sleeping','Use present continuous for actions happening now.'),
+q('simple-vs-continuous','Present simple vs present continuous','We usually _____ lunch at school.',['eat','are eating','eating'],'eat','Use present simple for regular habits.'),
+q('simple-vs-continuous','Present simple vs present continuous','They _____ a movie right now.',['watch','watches','are watching'],'are watching','Right now signals present continuous.'),
+q('simple-vs-continuous','Present simple vs present continuous','Ahmed usually _____ to school by bus.',['goes','is going','go'],'goes','Use present simple for routines.'),
+q('simple-vs-continuous','Present simple vs present continuous','We _____ dinner at home this week because they are repairing our kitchen.',['don’t eat','aren’t eating','doesn’t eat'],'aren’t eating','This week shows a temporary situation, so use present continuous.'),
+q('simple-vs-continuous','Present simple vs present continuous','My brother _____ coffee in the evening because it keeps him awake.',['isn’t drinking','don’t drink','doesn’t drink'],'doesn’t drink','Use present simple negative for habits.'),
+q('simple-vs-continuous','Present simple vs present continuous','Sara _____ with her family this month because she has a job in Dubai.',['doesn’t stay','isn’t staying','don’t stay'],'isn’t staying','This month shows a temporary action.'),
+q('simple-vs-continuous','Present simple vs present continuous','We usually _____ lunch at restaurants. It is not healthy.',['aren’t eating','don’t eat','doesn’t eat'],'don’t eat','Use present simple negative for regular habits.'),
+q('simple-vs-continuous','Present simple vs present continuous','My parents _____ TV right now. We can watch what we want.',['don’t watch','doesn’t watch','aren’t watching'],'aren’t watching','Right now shows a present continuous action.'),
+q('simple-vs-continuous','Present simple vs present continuous','_____ your parents _____ your grandmother today?',['Do ... visit','Are ... visiting','Is ... visiting'],'Are ... visiting','Today shows a temporary action, so use present continuous.'),
+q('simple-vs-continuous','Present simple vs present continuous','_____ your sister usually _____ to school?',['Does ... walk','Is ... walking','Are ... walk'],'Does ... walk','Usually shows a simple present routine.'),
+q('simple-vs-continuous','Present simple vs present continuous','Why _____ you _____ a jacket today? It is very hot outside.',['do ... wear','are ... wearing','is ... wear'],'are ... wearing','Today shows the action happening now or temporarily.'),
+q('simple-vs-continuous','Present simple vs present continuous','What time _____ he usually _____ to bed?',['is ... going','does ... go','are ... go'],'does ... go','Usually shows a simple present routine.'),
+q('simple-vs-continuous','Present simple vs present continuous','_____ your classmates _____ for the exam right now?',['Do ... study','Are ... studying','Does ... study'],'Are ... studying','Right now signals present continuous.'),
+q('simple-vs-continuous','Present simple vs present continuous','Why _____ your brother _____ right now?',['does ... cry','is ... crying','are ... crying'],'is ... crying','Right now signals present continuous.'),
+q('simple-vs-continuous','Present simple vs present continuous','_____ your friends usually _____ football after school?',['Are ... playing','Do ... play','Does ... play'],'Do ... play','Usually shows a simple present habit.'),
+q('simple-vs-continuous','Present simple vs present continuous','Where _____ she _____ this summer?',['does ... work','are ... working','is ... working'],'is ... working','This summer shows a temporary action.'),
+q('simple-vs-continuous','Present simple vs present continuous','What _____ your father usually _____ for breakfast?',['is ... eating','does ... eat','are ... eat'],'does ... eat','Usually shows a simple present routine.'),
+q('simple-vs-continuous','Present simple vs present continuous','_____ you _____ in your room right now?',['Do ... study','Are ... studying','Does ... study'],'Are ... studying','Right now signals present continuous.'),
+q('simple-vs-continuous','Present simple vs present continuous','Why _____ they usually _____ first class? Because it is very comfortable.',['are ... traveling','do ... travel','does ... travel'],'do ... travel','Usually shows a simple present habit.'),
+// Wh Questions
+q('wh-questions','Wh- questions','“_____ do you go to school?” “By bus.”',['How','When','Where'],'How','Use how to ask about transportation.'),
+q('wh-questions','Wh- questions','“_____ does your mother work?” “At a hospital.”',['What','Where','When'],'Where','Use where to ask about places.'),
+q('wh-questions','Wh- questions','“_____ do you study English?” “Because I need it for university.”',['Why','Where','When'],'Why','Use why to ask for reasons.'),
+q('wh-questions','Wh- questions','“_____ do you have English class?” “On Sunday and Tuesday.”',['How often','What','Where'],'How often','Use how often to ask about frequency.'),
+q('wh-questions','Wh- questions','“_____ is your favorite subject?” “Math.”',['Where','What','When'],'What','Use what to ask about things.'),
+q('wh-questions','Wh- questions','“_____ do you wake up every morning?” “At 6 am.”',['How','When','Where'],'When','Use when to ask about time.'),
+q('wh-questions','Wh- questions','“_____ do you usually study?” “At the library.”',['What','Where','Why'],'Where','Use where to ask about places.'),
+q('wh-questions','Wh- questions','“_____ do you exercise?” “Three times a week.”',['How often','What','When'],'How often','Use how often to ask about frequency.'),
+q('wh-questions','Wh- questions','“_____ do you go to bed?” “At 11 pm.”',['Where','Why','When'],'When','Use when to ask about time.'),
+q('wh-questions','Wh- questions','“_____ do you like English?” “Because it is interesting.”',['Where','Why','How'],'Why','Use why to ask for reasons.'),
+q('wh-questions','Wh- questions','“_____ do you travel to school?” “By car.”',['How','When','Where'],'How','Use how to ask about transportation.'),
+q('wh-questions','Wh- questions','“_____ does your father work?” “In a bank.”',['What','Where','When'],'Where','Use where to ask about location.'),
+q('wh-questions','Wh- questions','“_____ is your English class?” “At 10 am.”',['When','Why','Where'],'When','Use when to ask about time.'),
+q('wh-questions','Wh- questions','“_____ do you play football with?” “With my friends.”',['Who','Why','When'],'Who','Use who to ask about people.'),
+q('wh-questions','Wh- questions','“_____ do you go to the gym?” “Because I want to be healthy.”',['Why','Where','What'],'Why','Use why to ask for reasons.'),
+q('wh-questions','Wh- questions','“_____ do you usually eat lunch?” “At school.”',['What','Where','How often'],'Where','Use where to ask about places.'),
+q('wh-questions','Wh- questions','“_____ do you visit your grandparents?” “Every weekend.”',['How often','What','Why'],'How often','Use how often for frequency.'),
+q('wh-questions','Wh- questions','“_____ is your birthday?” “In May.”',['When','Where','Why'],'When','Use when to ask about dates and times.')
+];
+const EXAM_WEIGHTS={'simple-present':3,'present-continuous':2,'modal-form':3,'modal-meaning':3,'gerunds':3,'simple-vs-continuous':3,'wh-questions':3};
+let state={};
+const $=id=>document.getElementById(id);
+function shuffle(a){const c=[...a];for(let i=c.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[c[i],c[j]]=[c[j],c[i]]}return c}
+function sample(a,n){const out=[];while(out.length<n)out.push(...shuffle(a));return out.slice(0,n)}
+function byCat(cat){return cat==='all'?BANK:BANK.filter(x=>x.category===cat)}
+function buildAll(total){const unit=total/20;let out=[];Object.entries(EXAM_WEIGHTS).forEach(([cat,w])=>out.push(...sample(byCat(cat),Math.round(w*unit))));while(out.length<total)out.push(...sample(BANK,1));return shuffle(out.slice(0,total))}
+function buildQueue(cat,mode){if(mode==='endless')return shuffle(byCat(cat));const total=Number(mode);return cat==='all'?buildAll(total):sample(byCat(cat),total)}
+function start(){state={mode:$('modeSelect').value,category:$('categorySelect').value,queue:[],missedQueue:[],current:null,totalTarget:null,answered:0,correct:0,incorrect:0,missed:[],locked:false};state.totalTarget=state.mode==='endless'?null:Number(state.mode);state.queue=buildQueue(state.category,state.mode);$('setup').classList.add('hidden');$('results').classList.add('hidden');$('quiz').classList.remove('hidden');stats();next()}
+function next(){state.locked=false;$('feedback').classList.add('hidden');$('nextBtn').classList.add('hidden');$('answers').innerHTML='';if(state.totalTarget&&state.answered>=state.totalTarget)return end();if(state.mode==='endless'){if(!state.queue.length)state.queue=shuffle(byCat(state.category));state.current=(state.missedQueue.length&&Math.random()<.35)?state.missedQueue.shift():state.queue.shift()}else{if(!state.queue.length)return end();state.current=state.queue.shift()}$('progressText').textContent=state.totalTarget?`Question ${state.answered+1} of ${state.totalTarget}`:`Question ${state.answered+1}`;$('focusText').textContent=state.current.focus;$('questionText').textContent=state.current.text;shuffle(state.current.options).forEach(opt=>{const b=document.createElement('button');b.className='answer-btn';b.textContent=opt;b.onclick=()=>choose(opt,b);$('answers').appendChild(b)})}
+function choose(choice,btn){if(state.locked)return;state.locked=true;state.answered++;const ok=choice===state.current.correct;[...$('answers').querySelectorAll('button')].forEach(b=>{b.disabled=true;if(b.textContent===state.current.correct)b.classList.add('correct')});if(ok){state.correct++;$('feedback').className='feedback good';$('feedback').innerHTML='✔ Correct!'}else{state.incorrect++;btn.classList.add('incorrect');state.missed.push(state.current);if(state.mode==='endless')state.missedQueue.push(state.current);$('feedback').className='feedback bad';$('feedback').innerHTML=`✘ Incorrect.<br>Correct answer: <strong>${state.current.correct}</strong><br>${state.current.feedback}`}$('feedback').classList.remove('hidden');$('nextBtn').textContent=state.totalTarget&&state.answered>=state.totalTarget?'See Results':'Next Question';$('nextBtn').classList.remove('hidden');stats()}
+function stats(){const t=state.correct+state.incorrect;$('correctCount').textContent=state.correct||0;$('incorrectCount').textContent=state.incorrect||0;$('accuracyText').textContent=t?`${Math.round(state.correct/t*100)}%`:'0%'}
+function end(){$('quiz').classList.add('hidden');$('results').classList.remove('hidden');const t=state.correct+state.incorrect;const score=t?Math.round(state.correct/t*100):0;$('finalScore').innerHTML=`<strong>${state.correct}</strong> correct out of <strong>${t}</strong> answered. Accuracy: <strong>${score}%</strong>.`;$('reviewList').classList.add('hidden');$('reviewList').innerHTML=''}
+function review(){const seen=new Set(),items=[];state.missed.forEach(x=>{const k=x.text+x.correct;if(!seen.has(k)){seen.add(k);items.push(x)}});$('reviewList').innerHTML=items.length?items.map((x,i)=>`<div class="review-item"><strong>${i+1}. ${x.text}</strong><br>Correct answer: <strong>${x.correct}</strong><br>${x.feedback}</div>`).join(''):'<div class="review-item">No missed questions. Excellent work.</div>';$('reviewList').classList.toggle('hidden')}
+$('startBtn').onclick=start;$('nextBtn').onclick=next;$('stopBtn').onclick=end;$('tryAgainBtn').onclick=()=>{$('results').classList.add('hidden');$('setup').classList.remove('hidden')};$('reviewBtn').onclick=review;
+</script>
+
+
+</body></html>
